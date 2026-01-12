@@ -1,0 +1,5 @@
+imageio-ffmpeg
+pyinstaller
+pymupdf
+Pillow
+imageio
